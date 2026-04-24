@@ -1,0 +1,34 @@
+# Arduino / ESP32
+.pio/
+.vscode/
+build/
+*.elf
+*.bin
+*.map
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+*.suo
+*.user
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Private-only assets (do not commit)
+/firmware/
+/3D/
+/CAM/
+*.SLDPRT
+*.SLDASM
+*.STEP
+*.step
+*.STL
+*.stl
+*.pdsprj*
+*.xlsx
